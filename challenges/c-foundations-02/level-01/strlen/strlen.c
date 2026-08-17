@@ -1,11 +1,9 @@
-#include <stddef.h>
-
-int	strlen(char *s)
+int	strlen(char *str)
 {
 	int	i;
 
 	i = 0;
-	while (s[i] != '\0')
+	while (str[i] != '\0')
 		i++;
 	return (i);
 }
