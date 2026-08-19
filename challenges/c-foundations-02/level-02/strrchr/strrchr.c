@@ -2,30 +2,33 @@
 
 char	*strrchr(const char *s, int c)
 {
-	int		i;
-	char	*last;
+	int 	i;
+	char	*chr;
 
 	i = 0;
-	last = NULL;
+	chr = NULL;
 	while (s[i] != '\0')
 	{
-		if (s[i] == (char)c)
-			last = (char *)&s[i];
+		if (s[i] == c)
+			chr = (char *)&s[i];
 		i++;
 	}
-	if ((char)c == '\0')
-		return ((char *)&s[i]);
-	return (last);
+	if (s[i] == (char)c)
+		chr = (char *)&s[i];
+	return (chr);
 }
 /*
 #include <stdio.h>
 
-int	main(char **argv)
+int	main(void)
 {
+	char	*str;
+	int		chr;
 	char	*result;
 
-	result = strrchr(argv[1], argv[2]);
-	printf("Letra encontrada: %s", result);
+	str = "Hola alo";
+	chr = 'a';
+	result = strrchr(str, chr);
+	printf("Letra: %s", result);
 	return (0);
-}
-*/
+}*/
